@@ -224,4 +224,4 @@ proc ::oauth2::core::jwt_verify {key compact args} {
     return $fields
 }
 source [file join [file dirname [info script]] store.tcl]
-package provide pure-tcl-oauth2-core 0.1.1
+package provide pure-tcl-oauth2-core 0.1.2

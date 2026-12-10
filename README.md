@@ -9,7 +9,7 @@ Dependencies: `tjson >=1.0.30`, `thashlib >=0.1.1`, `tink >=20240704.0.3`
 `tpersist >=0.1.5` and its SQLite or PostgreSQL driver. No JOSE extension is needed.
 
 ```tcl
-package require pure-tcl-oauth2-core 0.1.1
+package require pure-tcl-oauth2-core 0.1.2
 set pair [::oauth2::core::pkce]
 # dict: code_verifier, code_challenge, code_challenge_method (S256)
 set bytes [::oauth2::core::b64decode [::oauth2::core::b64encode abc]]

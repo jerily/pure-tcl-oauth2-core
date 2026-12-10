@@ -5,15 +5,18 @@
       "name": "oauth2_records",
       "columns": {
         "tenant": {
-          "type": "text",
+          "type": "varchar",
+          "length": 255,
           "not_null": true
         },
         "kind": {
-          "type": "text",
+          "type": "varchar",
+          "length": 64,
           "not_null": true
         },
         "id": {
-          "type": "text",
+          "type": "varchar",
+          "length": 255,
           "not_null": true
         },
         "data": {
@@ -29,7 +32,8 @@
           "not_null": true
         },
         "group_id": {
-          "type": "text",
+          "type": "varchar",
+          "length": 255,
           "not_null": true
         }
       },
