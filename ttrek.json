@@ -1,6 +1,6 @@
 {
   "name": "pure-tcl-oauth2-core",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
   "dependencies": {
     "tcl": ">=9.1.0,<10.0.0",
